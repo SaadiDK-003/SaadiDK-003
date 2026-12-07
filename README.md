@@ -34,6 +34,6 @@ I’m a full-stack web developer and designer passionate about building modern w
 ---
 
 ### 🌐 Connect With Me
-* **GitHub:** [@SaadiDK-003](https://github.com)
-* **Facebook:** [@SaadiDK](https://facebook.com)
-* **Steam:** [Saadi[DK]](https://steamcommunity.com)
+* **GitHub:** [@SaadiDK-003](https://github.com/SaadiDK-003)
+* **Facebook:** [@SaadiDK](https://facebook.com/SaadiDK)
+* **Steam:** [Saadi[DK]](https://steamcommunity.com/id/SaadiDK)
