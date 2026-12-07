@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Saad Ahmad (SaadiDK) 👋
 
-<!--
-**SaadiDK-003/SaadiDK-003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web & Software Developer | UI/Web Designer | PC Gamer**  
+📍 Karachi, Pakistan
 
-Here are some ideas to get you started:
+I’m a full-stack web developer and designer passionate about building modern web applications, e-commerce platforms, and mobile solutions. You might also know me across the web and gaming communities as **SaadiDK** or **Saadi[DK]**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+* 💻 **Role:** Web & Software Developer / UI Designer (formerly Designer at Mage4 & Lead Programmer at CrazyGamerZ)
+* 🛠️ **Focus:** Full-stack web development, custom e-commerce storefronts, mobile apps, and server deployment
+* 🎮 **Gaming:** Long-time PC gamer and community developer (`Saadi[DK]`)
+
+---
+
+### 🧰 Tech Stack & Skills
+* **Frontend:** HTML5, CSS3, jQuery, React, Next.js
+* **Backend:** PHP, .NET
+* **DevOps & Infrastructure:** Server configuration, domain & hosting setup, DNS pointing, website & server migrations
+* **Design & Tools:** UI/UX Web Design, Git, Shopify / Custom CMS
+
+---
+
+### 📌 Featured Projects
+
+#### Web & E-Commerce
+* **[RXNICOTINE®](https://rxnicotine.com/)** — Custom e-commerce storefront and product experience built for a nicotine-free electronic sensory delivery brand.
+* **[NMF Tutors](https://nmftutors.com/)** — Educational tutoring platform connecting students with qualified tutors.
+
+#### Mobile Applications
+* **[School Van Tracking](https://schoolvantracking.com/)** — Real-time school transport tracking mobile application built for safe student rides and parent peace of mind.
+
+---
+
+### 🌐 Connect With Me
+* **GitHub:** [@SaadiDK-003](https://github.com)
+* **Facebook:** [@SaadiDK](https://facebook.com)
+* **Steam:** [Saadi[DK]](https://steamcommunity.com)
